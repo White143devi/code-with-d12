@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111723"/><stop offset="1" stop-color="#21130f"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#25283a"/><stop offset="1" stop-color="#10121b"/></linearGradient>
+    <radialGradient id="lamp"><stop stop-color="#ff8b4e" stop-opacity=".7"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#wall)" d="M0 0h1200v900H0z"/>
+  <path d="M0 590h1200v310H0z" fill="#0b0d13"/>
+  <path d="M90 90h1020v500H90z" stroke="#fff" stroke-opacity=".08"/>
+  <path d="M150 140h400v250H150zM580 140h470v250H580z" fill="#171a24" stroke="#fff" stroke-opacity=".12"/>
+  <path d="M190 330 290 210l95 75 82-105" stroke="#ff7845" stroke-width="4"/>
+  <path d="M615 305h360M615 335h270M615 365h310" stroke="#8b7dff" stroke-opacity=".65" stroke-width="5"/>
+  <ellipse cx="890" cy="520" rx="300" ry="230" fill="url(#lamp)"/>
+  <path d="M105 640h990l-90 45H190z" fill="#35333a"/>
+  <path d="M190 685h820l-55 145H240z" fill="#171921" stroke="#fff" stroke-opacity=".1"/>
+  <path d="M430 625h360v18H430z" fill="#090a0f"/>
+  <path d="M475 610c0-22 18-40 40-40h190c22 0 40 18 40 40v10H475z" fill="#262936" stroke="#fff" stroke-opacity=".14"/>
+  <path d="M520 600h180" stroke="#35d6c4" stroke-opacity=".7" stroke-width="3"/>
+  <circle cx="1010" cy="180" r="8" fill="#ff7845"/><circle cx="1040" cy="180" r="8" fill="#35d6c4"/>
+</svg>
